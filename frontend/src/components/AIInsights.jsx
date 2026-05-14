@@ -299,15 +299,7 @@ const AIInsights = ({ results, simpleMode }) => {
                     </div>
                  </div>
 
-                 {/* Execution block */}
-                 <div className="flex justify-end pt-4 pb-2">
-                    <button 
-                        onClick={() => setSelectedAction(null)} 
-                        className="bg-emerald-500 hover:bg-emerald-600 text-white px-8 py-3 rounded-lg font-bold shadow-md shadow-emerald-500/20 transition-all flex items-center gap-2"
-                    >
-                        Confirm Execution <ArrowRight size={18} />
-                    </button>
-                 </div>
+
               </div>
 
             </div>
